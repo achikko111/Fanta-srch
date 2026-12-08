@@ -18,7 +18,7 @@
 | 版本 | 构建 | 大小 | 下载 | 说明 |
 |---|---|---|---|---|
 | 1.0.0 | 1 | 15.6 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.0.0-1/Fanta-srch-1.0.0-arm64-v2.apk) | 首版「直达」：八应用，含扫码区、历史搜索、无障碍代点 |
-| 1.0.0 | 1 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.0.0-1-2/%E7%9B%B4%E8%BE%BE-1.0.0-arm64-v1.apk) | 首版「直达」：八应用，含扫码区、历史搜索、无障碍代点 |
+| 1.0.0 | 1 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.0.0-1-2/Fanta-srch-1.0.0-1-arm64-v2.apk) | 首版「直达」：八应用，含扫码区、历史搜索、无障碍代点 |
 | 1.1.0 | 2 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.1.0-2/Fanta-srch-1.1.0-arm64-v3.apk) | 行高 48→62，接入实时候选词，新增 INTERNET 权限 |
 | 1.2.0 | 3 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.2.0-3/Fanta-srch-1.2.0-arm64-v4.apk) | 新增 4×1 桌面小部件与原地悬浮输入窗 |
 | 1.2.1 | 4 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.2.1-4/Fanta-srch-1.2.1-arm64-v5.apk) | 小部件五个图标显示区缩至原尺寸 85% |
