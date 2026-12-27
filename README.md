@@ -2,7 +2,7 @@
 
 轻量搜索直达工具，含 4×1 桌面小部件与原地悬浮输入窗。Android，arm64。
 
-**当前版本：1.3.0（build 6）** ・ [下载 APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.3.0-6/Fanta-srch-1.3.0-arm64-v7.apk)
+**当前版本：1.3.1（build 7）** ・ [下载 APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.3.1-7/Fanta-srch-1.3.1-arm64-v8.apk)
 
 ## 安装说明
 
@@ -11,7 +11,7 @@
 - 全部版本签名一致（SHA-1 `cc536f3e22f2ae1baea1d605b3b30d45a58ed80f`），可直接覆盖安装，不必先卸载。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（7 个）
+## 全部版本（8 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -23,12 +23,12 @@
 | 1.2.0 | 3 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.2.0-3/Fanta-srch-1.2.0-arm64-v4.apk) | 新增 4×1 桌面小部件与原地悬浮输入窗 |
 | 1.2.1 | 4 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.2.1-4/Fanta-srch-1.2.1-arm64-v5.apk) | 小部件五个图标显示区缩至原尺寸 85% |
 | 1.2.2 | 5 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.2.2-5/Fanta-srch-1.2.2-arm64-v6.apk) | 小部件图标改为 90%；悬浮窗标题图标换为官方应用图标 |
-| 1.3.0 **当前** | 6 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.3.0-6/Fanta-srch-1.3.0-arm64-v7.apk) | 哔哩哔哩新增 HD 候选包名 tv.danmaku.bilibilihd |
+| 1.3.0 **当前** | 6 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-srch/releases/download/v1.3.1-7/Fanta-srch-1.3.1-arm64-v8.apk) | 哔哩哔哩新增 HD 候选包名 tv.danmaku.bilibilihd |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-581fc2e2b8e10e8da36c9b6da43cd2a460103f179e5390a4c33fe1cc39c165c0  Fanta-srch-1.3.0-arm64-v7.apk
+8da0784d7424b7654507b65fdf0e7a988ab03bd0169ecf692d600033628da084  Fanta-srch-1.3.1-arm64-v8.apk
 ```
